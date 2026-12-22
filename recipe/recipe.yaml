@@ -1,5 +1,5 @@
 context:
-  version: "3.12.0"
+  version: "3.13.0"
 
 package:
   name: mistralai
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/mistralai/mistralai-${{ version }}.tar.gz
-  sha256: 4f636557729ce8479863f50d2ae8cd49b7452107d728af2d89d5b6e5105fbd44
+  sha256: ba242229ce5386d082f9bd852e79faa396bbeede41237e375eda8dce3684c6c3
 
 build:
   noarch: python
